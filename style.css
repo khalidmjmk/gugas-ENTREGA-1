@@ -1,0 +1,95 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+.faixa {
+    background-color: #b22222;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+header {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 40px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+.carta {
+    background-color: white;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 25px;
+    line-height: 1.6;
+}
+
+.lagrima {
+    text-align: right;
+    font-size: 25px;
+}
+
+.medidor {
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.medidor-titulo {
+    margin-bottom: 10px;
+}
+
+.barra {
+    background-color: #cccccc;
+    height: 20px;
+}
+
+.enchimento {
+    background-color: #b22222;
+    height: 20px;
+    width: 0%;
+}
+
+.medidor-status {
+    margin-top: 8px;
+}
+
+.assinatura {
+    text-align: right;
+    font-style: italic;
+}
+
+.apoio {
+    background-color: white;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 25px;
+}
+
+.apoio li {
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #b22222;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+.contador {
+    margin-top: 10px;
+}
